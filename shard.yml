@@ -1,0 +1,9 @@
+name: gddb_vram
+version: 0.1.0
+authors:
+  - GameDevDB <hello@gamedevdb.com>
+description: |
+  GPU VRAM texture budget calculator for BC7, ASTC, and RGBA8 mipmaps. Companion library to GameDevDB (https://gamedevdb.com).
+homepage: https://gamedevdb.com
+license: MIT
+crystal: ">= 1.0.0"
